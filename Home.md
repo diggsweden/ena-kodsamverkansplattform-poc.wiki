@@ -1,28 +1,58 @@
 Welcome to the ena-kodsamverkansplattform-poc wiki!
 
-**Kodsamverkansplattform för offentlig sektor**
+# Varför görs denna Proof of Concept?
+Offentlig sektor utvecklar i dag mycket programvara som skulle kunna återanvändas av andra myndigheter. Samtidigt sker utveckling och förvaltning ofta i separata miljöer och med olika arbetssätt. Det kan leda till dubbelarbete och göra det svårt att dela och vidareutveckla befintliga lösningar.
 
-*Användarfall -use cases och nyttan av PoC*
+En gemensam kodsamverkansplattform kan ge bättre förutsättningar att dela, återanvända och vidareutveckla öppen programvara över organisationsgränser.
 
-# 1. Syfte med PoC:en
+# Syfte med PoC:en
+PoC:en ska utvärdera om Forgejo eller annan kodsamverkansplattform kan utgöra teknisk grund för en framtida förvaltningsgemensam plattform. Samtidigt ska PoC:en bygga praktisk förmåga kring arbetssätt, roller, anslutning, stöd, säker utveckling, samverkan och tjänstemodell samt ta fram underlag inför ett eventuellt beslut 2027.
 
-PoC:en ska utvärdera om Forgejo, eller annan kodsamverkansplattform, kan fungera som teknisk grund för en framtida förvaltningsgemensam kodsamverkansplattform. Men den ska också börja bygga den praktiska förmågan: arbetssätt, stöd, roller, anslutning, säker utveckling, samverkan, tjänstemodell och underlag inför ett eventuellt beslut 2027.
+## Avgränsning
+PoC:en är en utvärderingsmiljö, inte en produktionstjänst. 
 
-Utgångspunkten är att PoC:en är en utvärderingsmiljö, inte en produktionstjänst. Den ska drivas med avgränsad omfattning, speglade publika repon och tydlig möjlighet att avvecklas utan verksamhetskritiskt beroende.
+Den ska vara liten men representativ, bygga på speglade publika repos och kunna avvecklas utan verksamhetskritiskt beroende. 
 
-## Arbetsantagande från skissen
+Den ska inte hantera känsligt material eller skapa produktionsberoenden, men ge tillräckligt realistiska användare, projekt och flöden för att identifiera vad som krävs inför 2027.
 
-Skissen visar en liten samverkanskärna: Samverkansgrupp Ena, Digg/PTS som färdledare och applikations-/adminansvar, projektledning i samverkan med Arbetsförmedlingen och Trafikverket, teknisk specialistfunktion samt driftspår via FK/Nitis eller alternativ modell. PoC:en bör därför både pröva teknik och tydliggöra roller.
+# Vad PoC:en ska visa
+1. Om Forgejo täcker offentlig sektors grundbehov: Git-repon, organisationer, team, issues, merge requests, kodgranskning, Pages, paketregister, API:er, autentisering och behörigheter.
+1. Om en svensk offentlig testmiljö enkelt kan drifta plattformen med tillräcklig kontroll över loggning, patchning, lagring, runners, åtkomst och grundläggande säkerhetsprocesser.
+1. Om säkra CI/CD-mallar kan tas fram och återanvändas: SAST/SCA, branch protection, obligatorisk kodgranskning, signering, hemlighetshantering, artefakter och paketflöden.
+1. Om spegling av publika repon från befintliga GitHub-/GitLab-ytor fungerar smärtfritt.
+1. Hur flera myndigheter kan arbeta i samma plattform utan att ansvar, behörigheter, ägarskap och support blir otydliga.
+1. Lyfta ytterligare organisatoriska, juridiska, säkerhetsmässiga, tekniska och tjänstemässiga gap inför en skarp tjänst.
+1. Skärpa beslutsunderlag som inför 2027: plattformsval, kostnad, driftbeställning, anslutningsprocess, SLA-nivå, finansiering, förvaltning och mandat.
 
-![Picture 1](Inklistrad_text_6_image1.png)
+**Förmågor som PoC:en ska pröva och bygga**
 
-# 2. Aktörernas use case och vad de vill få ut
-
-Aktör | Use case / förväntad nytta
+Område | Vad PoC:en ska testa och etablera
 -- | --
-Digg/Digitaliseringsmyndigheten | Börja bygga en normerande offentlig förmåga: mallar, CI/CD-referenser, säkerhetspraxis, öppen programvaru-stöd, anslutningsmodell arktietkur och förvaltning nära Ena. Digg vill visa att plattformen har potential i en riktigt form bli en byggsten i den nationella digitala infrastrukturen, inte bara en teknisk repo-yta.
-Ena / Samverkansgrupp Ena | PoC:en ska visa hur Ena kan gå från strategi, standarder och kataloger till faktisk samutveckling och återanvändning. Börja testa hur kodsamverkans rekommendation kan fungera i praktik. Bygga upp en långvarig kompetenssamverkan i området.
-Försäkringskassan / FKIT / Nitis | Pröva rollen som drift- och möjlig tjänsteleverantör, med Digitaliseringsmyndigheten som beställare och färdledare. PoC:en ska ge erfarenhet av stabilitet, drift, arkitektur, patchning, loggning, runners/körare, , incidenthantering, kostnadsbild och gränsen mellan infrastrukturdrift och applikationsförvaltning.
-Trafikverket | Validera att samverka o modell fungerar för en stor tekniskt mogen myndighet med egna utvecklingsmiljöer, krav och samverkansbehov. Ligger i linje med framtida mål hos myndighetn.
-Arbetsförmedlingen | Bidra med projektlednings- och öppen programvara-erfarenhet samt pröva hur kodsamverkansforum och taktisk ledning kan fungera över myndighetsgränser. Hitta alternativ till sina egna nuvarande lösningar för samverkan och delning
-Offentlig sektor i stort | Få lägre tröskel till koddelning, säkrare återanvändning, bättre kvalitet, mindre dubbelutveckling och en svensk samverkansyta som inte kräver att varje aktör bygger egen policy-, säkerhets- och plattformsförmåga från grunden.
+Offentlig sektors arbetssätt | Onboarding, organisationsytor, publicering, kodgranskning, mottagande av bidrag samt roller för ägare, maintainer och externa bidragsgivare. Processer för att dela och återanvända kod.
+Främjande och stöd | Startpaket, mallar, utbildning, licens- och säkerhetsstöd, dokumentationskrav, rekommenderade README-/CONTRIBUTING-filer samt stöd för öppna projekt.
+Förvaltningsmodell | Gränsdragning mellan plattformsägare, driftleverantör, deltagande organisationer, samverkansforum, interimsstyrning och taktisk ledning. Tydliggöra vad som gäller under PoC:en 2026 och vad som behöver etableras inför 2027.
+Tjänstemodell | Drift, support, incidentflöden, patchning, backup och anslutningsprocess. PoC:en ska testa en lättviktig och snabb modell, inte bygga den fullständiga tjänstemodellen för 2027.
+Teknisk kravbild | Testa och dokumentera funktionella behov samt jämföra Forgejo, GitLab och andra relevanta alternativ mot en gemensam kravbild.
+Risk- och gapbild | Identifiera hinder som uppstår när flera aktörer använder samma miljö, exempelvis kring identitet, behörighet, ansvar, sekretessgränser, dataskydd, loggning, externa bidrag och support.
+
+
+# Ansvar, roller och insyn
+
+Under hösten 2026 bildas en arbetsgrupp med representanter från Digg, Trafikverket, Försäkringskassan och Arbetsförmedlingen. 
+
+Arbetsförmedlingen leder och samordnar PoC:en tillsammans med Trafikverket och Digg. 
+
+Trafikverket tillhandahåller en tidig labbmiljö för tekniska tester. 
+
+Försäkringskassan ansvarar för den grundläggande infrastrukturen och driften av den gemensamma testmiljön. 
+
+Digg, Trafikverket och Försäkringskassan deltar i applikationskonfiguration, administration och teknisk testning utifrån sina roller. 
+
+Frivilliga myndigheter deltar i PoC:en genom att spegla publika repositories från sina befintliga kodmiljöer till PoC-instansen. Originalen ligger kvar i respektive miljö. På så sätt skapas realistiska förutsättningar för test och utvärdering, samtidigt som PoC:en kan avvecklas utan påverkan på verksamhetskritisk kod eller data.
+
+Berörda aktörer har relevant insyn och administratörsbehörighet – PoC:en ska just pröva hur ansvar och roller kan fördelas i en framtida gemensam tjänst.
+
+
+
+
+
