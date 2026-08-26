@@ -5,6 +5,8 @@ Offentlig sektor utvecklar i dag mycket programvara som skulle kunna återanvän
 
 En gemensam kodsamverkansplattform kan ge bättre förutsättningar att dela, återanvända och vidareutveckla öppen programvara över organisationsgränser.
 
+PoC:en är en fortsättning på den rapport om kodsamverkan som ett antal myndigheter gemensamt tog fram för Ena 2025. (Ett utkast ses här, färdiga rapporten får begäras som allmän handling) https://github.com/diggsweden/ena-samverkansplattform-os
+
 # Syfte med PoC:en
 PoC:en ska utvärdera om Forgejo eller annan kodsamverkansplattform kan utgöra teknisk grund för en framtida förvaltningsgemensam plattform. Samtidigt ska PoC:en bygga praktisk förmåga kring arbetssätt, roller, anslutning, stöd, säker utveckling, samverkan och tjänstemodell samt ta fram underlag inför ett eventuellt beslut 2027.
 
@@ -24,8 +26,7 @@ Den ska inte hantera känsligt material eller skapa produktionsberoenden, men ge
 1. Lyfta ytterligare organisatoriska, juridiska, säkerhetsmässiga, tekniska och tjänstemässiga gap inför en skarp tjänst.
 1. Skärpa beslutsunderlag som inför 2027: plattformsval, kostnad, driftbeställning, anslutningsprocess, SLA-nivå, finansiering, förvaltning och mandat.
 
-**Förmågor som PoC:en ska pröva och bygga**
-
+## Förmågor som PoC:en ska pröva och bygga
 Område | Vad PoC:en ska testa och etablera
 -- | --
 Offentlig sektors arbetssätt | Onboarding, organisationsytor, publicering, kodgranskning, mottagande av bidrag samt roller för ägare, maintainer och externa bidragsgivare. Processer för att dela och återanvända kod.
