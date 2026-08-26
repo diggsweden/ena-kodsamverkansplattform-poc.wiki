@@ -41,15 +41,15 @@ Risk- och gapbild | Identifiera hinder som uppstår när flera aktörer använde
 
 Under hösten 2026 bildas en arbetsgrupp med representanter från Digg, Trafikverket, Försäkringskassan och Arbetsförmedlingen. 
 
-Arbetsförmedlingen leder och samordnar PoC:en tillsammans med Trafikverket och Digg. 
+* Arbetsförmedlingen leder och samordnar PoC:en tillsammans med Trafikverket och Digg. 
 
-Trafikverket tillhandahåller en tidig labbmiljö för tekniska tester. 
+* Trafikverket tillhandahåller en tidig labbmiljö för tekniska tester. 
 
-Försäkringskassan ansvarar för den grundläggande infrastrukturen och driften av den gemensamma testmiljön. 
+* Försäkringskassan ansvarar för den grundläggande infrastrukturen och driften av den gemensamma testmiljön. 
 
-Digg, Trafikverket och Försäkringskassan deltar i applikationskonfiguration, administration och teknisk testning utifrån sina roller. 
+* Digg, Trafikverket och Försäkringskassan deltar i applikationskonfiguration, administration och teknisk testning utifrån sina roller. 
 
-Frivilliga myndigheter deltar i PoC:en genom att spegla publika repositories från sina befintliga kodmiljöer till PoC-instansen. Originalen ligger kvar i respektive miljö. På så sätt skapas realistiska förutsättningar för test och utvärdering, samtidigt som PoC:en kan avvecklas utan påverkan på verksamhetskritisk kod eller data.
+* Frivilliga myndigheter deltar i PoC:en genom att spegla publika repositories från sina befintliga kodmiljöer till PoC-instansen. Originalen ligger kvar i respektive miljö. På så sätt skapas realistiska förutsättningar för test och utvärdering, samtidigt som PoC:en kan avvecklas utan påverkan på verksamhetskritisk kod eller data.
 
 Berörda aktörer har relevant insyn och administratörsbehörighet – PoC:en ska just pröva hur ansvar och roller kan fördelas i en framtida gemensam tjänst.
 
