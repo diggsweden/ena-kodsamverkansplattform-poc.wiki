@@ -1,6 +1,6 @@
 Welcome to the ena-kodsamverkansplattform-poc wiki!
 
-_Wikin används för löpande dokumentation av PoC:en. Innehåll, planering, ansvar och datum uppdateras under arbetets gång. Slutliga resultat och rekommendationer fastställs i samband med PoC:ens avslutande utvärdering._
+_Arbetsdokumentation: Wikin används för löpande dokumentation av PoC:en. Innehåll, planering, ansvar och datum uppdateras under arbetets gång. Slutliga resultat och rekommendationer fastställs i samband med PoC:ens avslutande utvärdering._
 
 # Varför görs denna Proof of Concept?
 Offentlig sektor utvecklar i dag mycket programvara som skulle kunna återanvändas av andra myndigheter. Samtidigt sker utveckling och förvaltning ofta i separata miljöer och med olika arbetssätt. Det kan leda till dubbelarbete och göra det svårt att dela och vidareutveckla befintliga lösningar.
