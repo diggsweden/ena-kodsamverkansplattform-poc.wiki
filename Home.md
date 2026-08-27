@@ -54,6 +54,8 @@ Under hösten 2026 bildas en arbetsgrupp med representanter från Digg, Trafikve
 Berörda aktörer har relevant insyn och administratörsbehörighet – PoC:en ska just pröva hur ansvar och roller kan fördelas i en framtida gemensam tjänst.
 
 
+# PoC-arkitektur
 
+<img width="1743" height="1096" alt="ark1" src="https://github.com/user-attachments/assets/d55a9a90-a68d-4dd1-b51c-9918f6704e0b" />
 
 
