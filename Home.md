@@ -27,8 +27,7 @@ Syftet med PoC:en är att ta fram ett praktiskt beslutsunderlag inför 2027 geno
 
 **Vad figuren visar** 
 Diagrammet är uppdelat i tre zoner: deltagande aktörer (gul ruta uppe till vänster), externa kodvärdar för spegling (rosa ruta uppe till höger) och själva PoC-miljön hos FKIT (streckad ruta nedanför). Cirkeln i mitten markerar att all trafik – både användartrafik (heldragna blå linjer) och spegling (orange streckade linjer) – passerar en kontrollerad åtkomstpunkt innan den når FKIT-miljön.
-Inom FKIT-miljön ligger applikationsservern (gul ruta till vänster), Pages-servern (blå ruta nedanför), CI/CD-motorn med sina tre runners (gröna rutor i mitten), container-/paketregistret samt det tre-delade lagringslagret (rosa rutor till höger). Runner C (macOS) är streckad eftersom den är osäker att tillhandahålla under PoC. Funktionella beskrivningar av varje komponent presenteras under [Arkitektur och komponenter](Länk)
-
+Inom FKIT-miljön ligger applikationsservern (gul ruta till vänster), Pages-servern (blå ruta nedanför), CI/CD-motorn med sina tre runners (gröna rutor i mitten), container-/paketregistret samt det tre-delade lagringslagret (rosa rutor till höger). Runner C (macOS) är streckad eftersom den är osäker att tillhandahålla under PoC. Funktionella beskrivningar av varje komponent presenteras under komponenttabellen nedan. 
 Komponent | Beskrivning | Antal
 -- | -- | --
 Forgejo huvudinstallation | Kärnan i plattformen. Hanterar webbgränssnitt,   API:er (Forgejo REST, Git LFS, Container Registry), SSH för Git-operationer,   autentisering och CI/CD-orkestrering. Containerbaserad drift på Linux-server. | 1
@@ -117,8 +116,14 @@ Under hösten 2026 bildas en arbetsgrupp med representanter från Digg, Trafikve
 
 Berörda aktörer har relevant insyn och administratörsbehörighet – PoC:en ska just pröva hur ansvar och roller kan fördelas i en framtida gemensam tjänst.
 
-# Tidplan och milstolpar
+## Tillkommande myndigheter under PoC:en
 
+PoC:en kommer under hösten ta emot inspel från fler myndigheter som vill bidra med användningsfall, behov eller erfarenheter. Arbetsgruppen bedömer tillsammans hur tillkommande bidrag kan tas om hand inom PoC:ens avgränsning och planering. På så sätt kan erfarenheter från fler myndigheter bidra till utvärderingen, samtidigt som PoC:ens genomförande och fokus bibehålls.
+
+# Tidplan och milstolpar
+De tekniska delarna av PoC:en kan i regel prövas snabbare än de organisatoriska och tjänstemässiga förmågor som krävs för en skarp gemensam tjänst. Tidplan och milstolpar kan därför komma att justeras under arbetets gång när nya erfarenheter och behov identifieras.
+
+Målsättningen är att sammanställa resultat och rekommendationer i en rapport vid årsskiftet 2026/2027. Vissa förmågor, särskilt kopplade till drift, support, förvaltning och myndighetssamverkan, kan dock behöva prövas och utvecklas vidare under Q1 2027.
 
 Datum | Milstolpe | Möte | Deltagare | Syfte / resultat
 -- | -- | -- | -- | --
