@@ -84,7 +84,7 @@ Speglingen gör det möjligt att testa hur en gemensam kodplattform kan fungera 
 > * Det gäller under PoC och även in en framtida eventuell tjänst.
 * Under PoC behöver också devops-ansvarig från nära samarbetespartner Digg, Trafikverket ha ett konto på runner-maskin (ej root) för att kunna ändra konfiguration och felsöka runner-applikationen, utan att behöva beställa av FK och belasta FK konstant. Denna del är endast giltig under PoC. I en riktig tjänst 
 
-#Säkerhet och drift under PoC
+# Säkerhet och drift under PoC
 * **Säkerhetsnivå.** PoC-miljön ska ha tillräcklig säkerhet för att utvärderingen ska vara meningsfull, men omfattas inte av produktionskrav. Säkerhetsramverket i Rapport 1.0.0, Bilaga B – med referenser till ISO 27001, OWASP, OpenSSF och OpenChain – används som referens för utvärderingen, inte som certifierings- eller efterlevnadskrav under PoC:en.
 * **Drift.** PoC-miljön följer samma driftvillkor som övriga FKIT-testmiljöer. Omstarter och underhåll genomförs på kontorstid och planeras utifrån driftorganisationens förutsättningar.
 * **Sårbarhetshantering.** Forgejo och runners patchas inom rimlig tid, utan ett skarpt SLA. CVE-bevakning och faktiska åtgärdstider dokumenteras och används som underlag i utvärderingen.
