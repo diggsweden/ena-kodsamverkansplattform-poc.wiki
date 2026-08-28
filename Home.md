@@ -85,15 +85,15 @@ Speglingen gör det möjligt att testa hur en gemensam kodplattform kan fungera 
 * Under PoC behöver också devops-ansvarig från nära samarbetespartner Digg, Trafikverket ha ett konto på runner-maskin (ej root) för att kunna ändra konfiguration och felsöka runner-applikationen, utan att behöva beställa av FK och belasta FK konstant. Denna del är endast giltig under PoC. I en riktig tjänst 
 
 #Säkerhet och drift under PoC
-Säkerhetsnivå. PoC-miljön ska ha tillräcklig säkerhet för att utvärderingen ska vara meningsfull, men omfattas inte av produktionskrav. Säkerhetsramverket i Rapport 1.0.0, Bilaga B – med referenser till ISO 27001, OWASP, OpenSSF och OpenChain – används som referens för utvärderingen, inte som certifierings- eller efterlevnadskrav under PoC:en.
-Drift. PoC-miljön följer samma driftvillkor som övriga FKIT-testmiljöer. Omstarter och underhåll genomförs på kontorstid och planeras utifrån driftorganisationens förutsättningar.
-Sårbarhetshantering. Forgejo och runners patchas inom rimlig tid, utan ett skarpt SLA. CVE-bevakning och faktiska åtgärdstider dokumenteras och används som underlag i utvärderingen.
-Backup. Respektive kodförrådsägare ansvarar för att kod och annan relevant data är säkrad. PoC:en prövar inte en gemensam backupmodell.
-Loggning. Åtgärder i Git-data, ärenden, kodbidrag och administration loggas med Forgejos inbyggda loggning. Loggar sparas under PoC-perioden och kan användas som utvärderingsunderlag.
-Hemligheter. Secrets hanteras med Forgejos inbyggda funktioner på repo- och organisationsnivå.
-Säkra CI/CD-pipelines. Säkra och återanvändbara pipelines är en central del av PoC:en. Digg tar fram referensmallar med bland annat SAST/SCA, signering, hemlighetshantering, branch protection och obligatorisk kodgranskning, med relevanta kontroller och verktyg från OWASP, OpenSSF och OpenChain.
+* **Säkerhetsnivå.** PoC-miljön ska ha tillräcklig säkerhet för att utvärderingen ska vara meningsfull, men omfattas inte av produktionskrav. Säkerhetsramverket i Rapport 1.0.0, Bilaga B – med referenser till ISO 27001, OWASP, OpenSSF och OpenChain – används som referens för utvärderingen, inte som certifierings- eller efterlevnadskrav under PoC:en.
+* **Drift.** PoC-miljön följer samma driftvillkor som övriga FKIT-testmiljöer. Omstarter och underhåll genomförs på kontorstid och planeras utifrån driftorganisationens förutsättningar.
+* **Sårbarhetshantering.** Forgejo och runners patchas inom rimlig tid, utan ett skarpt SLA. CVE-bevakning och faktiska åtgärdstider dokumenteras och används som underlag i utvärderingen.
+* **Backup.** Respektive kodförrådsägare ansvarar för att kod och annan relevant data är säkrad. PoC:en prövar inte en gemensam backupmodell.
+* **Loggning.** Åtgärder i Git-data, ärenden, kodbidrag och administration loggas med Forgejos inbyggda loggning. Loggar sparas under PoC-perioden och kan användas som utvärderingsunderlag.
+* **Hemligheter.** Secrets hanteras med Forgejos inbyggda funktioner på repo- och organisationsnivå.
+* **Säkra CI/CD-pipelines.** Säkra och återanvändbara pipelines är en central del av PoC:en. Digg tar fram referensmallar med bland annat SAST/SCA, signering, hemlighetshantering, branch protection och obligatorisk kodgranskning, med relevanta kontroller och verktyg från OWASP, OpenSSF och OpenChain.
 
-# Avgränsning
+## Avgränsning
 PoC:en är en utvärderingsmiljö, inte en produktionstjänst. 
 
 Den ska vara liten men representativ, bygga på speglade publika repos och kunna avvecklas utan verksamhetskritiskt beroende. 
@@ -131,7 +131,6 @@ Datum | Milstolpe | Möte | Deltagare | Syfte / resultat
 Dec/jan | M7 – Slutsatser och   rekommendation | Slutrapportering | ENA + PoC-ledning + relevanta   representanter | Presentera samlad slutsats,   kvarstående gap och möjliga alternativ inför 2027. Skapa underlag för   fortsatt dialog och beslut – inte fatta själva 2027-beslutet.
 
 
-# Länkar
 
 
 
