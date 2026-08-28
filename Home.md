@@ -22,7 +22,8 @@ Syftet med PoC:en är att ta fram ett praktiskt beslutsunderlag inför 2027 geno
 
 # PoC-arkitektur
 
-<img alt="ark1" src="https://github.com/user-attachments/assets/d55a9a90-a68d-4dd1-b51c-9918f6704e0b" />
+<img alt="poc-arkitektur-forgejo (3)" src="https://github.com/user-attachments/assets/49d803b5-5d0e-4caa-8849-1fededca2d89" />
+
 
 **Vad figuren visar** 
 Diagrammet är uppdelat i tre zoner: deltagande aktörer (gul ruta uppe till vänster), externa kodvärdar för spegling (rosa ruta uppe till höger) och själva PoC-miljön hos FKIT (streckad ruta nedanför). Cirkeln i mitten markerar att all trafik – både användartrafik (heldragna blå linjer) och spegling (orange streckade linjer) – passerar en kontrollerad åtkomstpunkt innan den når FKIT-miljön.
