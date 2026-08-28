@@ -11,7 +11,7 @@ PoC:en genomförs därför för att pröva vad som krävs ur ett tekniskt, organ
 
 PoC:en är en fortsättning på den rapport om kodsamverkan som ett antal myndigheter gemensamt tog fram för Ena 2025. (Ett utkast ses här, färdiga rapporten får begäras som allmän handling) https://github.com/diggsweden/ena-samverkansplattform-os
 
-# Syfte med PoC:en
+# Syfte 
 Syftet med PoC:en är att ta fram ett praktiskt beslutsunderlag inför 2027 genom att pröva:
 
 * om Forgejo kan utgöra teknisk grund för en gemensam kodsamverkansplattform,
@@ -37,24 +37,61 @@ Lagring   (External Storage) | PostgreSQL   för metadata, S3-kompatibel objektl
 Container-/paketregister | Inbyggt register för artefakter -   container-avbilder, npm-paket, pip-paket m.fl. | 1
 Autentisering | Två   parallella spår under PoC: Efos och OTP. | –
 
-# Vad PoC:en ska visa
-1. Om Forgejo täcker offentlig sektors grundbehov: Git-repon, organisationer, team, issues, merge requests, kodgranskning, Pages, paketregister, API:er, autentisering och behörigheter.
-1. Om en svensk offentlig testmiljö enkelt kan drifta plattformen med tillräcklig kontroll över loggning, patchning, lagring, runners, åtkomst och grundläggande säkerhetsprocesser.
-1. Om säkra CI/CD-mallar kan tas fram och återanvändas: SAST/SCA, branch protection, obligatorisk kodgranskning, signering, hemlighetshantering, artefakter och paketflöden.
-1. Om spegling av publika repon från befintliga GitHub-/GitLab-ytor fungerar smärtfritt.
-1. Hur flera myndigheter kan arbeta i samma plattform utan att ansvar, behörigheter, ägarskap och support blir otydliga.
-1. Lyfta ytterligare organisatoriska, juridiska, säkerhetsmässiga, tekniska och tjänstemässiga gap inför en skarp tjänst.
-1. Skärpa beslutsunderlag som inför 2027: plattformsval, kostnad, driftbeställning, anslutningsprocess, SLA-nivå, finansiering, förvaltning och mandat.
+# Utvärderingsområden
 
-# Förmågor som PoC:en ska pröva och bygga
-Område | Vad PoC:en ska testa och etablera
--- | --
-Offentlig sektors arbetssätt | Onboarding, organisationsytor, publicering, kodgranskning, mottagande av bidrag samt roller för ägare, maintainer och externa bidragsgivare. Processer för att dela och återanvända kod.
-Främjande och stöd | Startpaket, mallar, utbildning, licens- och säkerhetsstöd, dokumentationskrav, rekommenderade README-/CONTRIBUTING-filer samt stöd för öppna projekt.
-Förvaltningsmodell | Gränsdragning mellan plattformsägare, driftleverantör, deltagande organisationer, samverkansforum, interimsstyrning och taktisk ledning. Tydliggöra vad som gäller under PoC:en 2026 och vad som behöver etableras inför 2027.
-Tjänstemodell | Drift, support, incidentflöden, patchning, backup och anslutningsprocess. PoC:en ska testa en lättviktig och snabb modell, inte bygga den fullständiga tjänstemodellen för 2027.
-Teknisk kravbild | Testa och dokumentera funktionella behov samt jämföra Forgejo, GitLab och andra relevanta alternativ mot en gemensam kravbild.
-Risk- och gapbild | Identifiera hinder som uppstår när flera aktörer använder samma miljö, exempelvis kring identitet, behörighet, ansvar, sekretessgränser, dataskydd, loggning, externa bidrag och support.
+## Tekniska förutsättningar
+
+PoC:en ska utvärdera plattformens tekniska och praktiska förutsättningar. Bland annat prövas:
+
+* **Plattformens funktionalitet** – Git-repon, organisationer, team, issues, merge requests, kodgranskning, Pages, paketregister, API:er, autentisering och behörigheter.
+* **Drift och teknisk förvaltning** – loggning, patchning, lagring, runners, åtkomst och grundläggande säkerhetsprocesser i en svensk offentlig testmiljö.
+* **CI/CD och automatiserade kontroller** – säkra och återanvändbara flöden med automatiserade tester samt säkerhets- och kvalitetskontroller, exempelvis SAST/SCA, branch protection, signering och hantering av hemligheter, artefakter och paket.
+* **Spegling och samverkan med befintliga kodmiljöer** – hur publika repos från GitHub och GitLab kan speglas och användas i PoC-miljön.
+* **Prestanda och stabilitet** – exempelvis byggtider, kötid, stabilitet och resursutnyttjande för olika runners och pipelines.
+* **Tekniska alternativ** – hur Forgejo står sig mot GitLab och andra relevanta alternativ utifrån en gemensam kravbild.
+
+## Förmågor och förutsättningar för 2027
+
+PoC:en ska samtidigt ge erfarenheter och bidra till att identifiera vad som krävs för en eventuell gemensam tjänst. Det omfattar bland annat:
+
+* **Offentlig sektors arbetssätt** – onboarding, organisationsytor, publicering, mottagande av bidrag, kodgranskning och roller för ägare, maintainers och externa bidragsgivare.
+* **Främjande och stöd** – startpaket, mallar, utbildning, licens- och säkerhetsstöd, dokumentationskrav samt rekommendationer för README och CONTRIBUTING.
+* **Förvaltningsmodell** – ansvar och gränsdragning mellan plattformsägare, driftleverantör, deltagande organisationer och samverkansforum. Även skillnader mellan PoC:ens upplägg 2026 och en eventuell tjänst från 2027.
+* **Tjänstemodell** – drift, support, incidenthantering, patchning, backup och anslutningsprocess. PoC:en ska pröva en lättviktig modell, inte etablera den fullständiga tjänstemodellen för 2027.
+* **Risk- och gapbild** – identifiera tekniska, organisatoriska, juridiska och säkerhetsmässiga hinder som uppstår när flera aktörer använder samma miljö, exempelvis kring identitet, behörighet, ansvar, sekretessgränser, dataskydd, loggning, externa bidrag och support.
+
+## Speglade repos och användningsfall
+
+PoC:en ska använda spegling av befintliga publika kodförråd för att skapa realistiska förutsättningar för test och utvärdering. Det innebär att projektens originalkod ligger kvar i sin befintliga GitHub- eller GitLab-miljö. PoC-instansen blir en separat testmiljö och speglingen innebär därför inte någon permanent flytt eller migration.
+
+Speglingen gör det möjligt att testa hur en gemensam kodplattform kan fungera tillsammans med myndigheternas befintliga utvecklingsmiljöer och arbetssätt. Samtidigt kan deltagande projekt använda PoC-miljön för att pröva exempelvis samutveckling, mottagande av bidrag, CI/CD och säkerhetskontroller.
+
+### Speglingsmodellen
+* Beslut per projekt. För varje deltagande projekt bestäms hur speglingen ska genomföras. Som utgångspunkt används enkelriktad spegling från projektets originalplats till PoC-instansen. Tvåvägsspegling kan prövas för enstaka projekt om det finns ett tydligt behov och en hanterbar process.
+* Originalet ligger kvar. PoC-instansen ersätter inte projektets befintliga kodvärd. Originalet fortsätter att vara projektets ordinarie källa under PoC:en.
+* Tydlig märkning. Speglade repos märks tydligt som speglingar och innehåller en länk till originalplatsen samt information om PoC:ens syfte och att testmiljön kan avvecklas.
+* Avvecklingsbart. Eftersom PoC-instansen inte är den permanenta källan ska speglade repos kunna tas bort när PoC:en avslutas utan att påverka originalprojektet.
+
+## Autentisering och åtkomster 
+* PoC:en använder två parallella autentiseringsspår snarare än full federerad IAM mot varje deltagande myndighets. EFOS-användare loggar in som vanligt, de utan får använda OTP-lösning
+* I PoC sker och tillgången från Internet per vitlista, ie de IP som används för att komma åt tjänsten får delges. I skarp drift 2027 är  tjänsten öppen för alla att läsa kod (full funktionalitet kräver offentlig förvaltnings medlemskap alt  aktivt konto, ej anonymt). Orsaken är att en allmän öppning (under PoC) också kommer att kräva mer resurser och tid lagda på skydd.
+* På Forgejo får deltagande myndighet ett eget “organisation”-utrymme och administrerar sina egna projekt och team.
+* Användare ska komma åt Forgejo på de standardiserade sätt som man brukar kunna komma åt en sådan kodasamverkansplattformapplikation (se arkitekturbild, gränssnitt mot applikation). Användare ska kunna:
+> * Använda rest-API över https
+> * Webgränssnitt/Applikation över HTTPS
+> * Utföra standardoperationer som Git clone och push över SSH till kodförråd
+> * Undvika att tillåta Git Push över https,  osäkert då användaren då behöver ange lösen m.m. Vi ska jobba med ssh-nycklar här.
+> * Det gäller under PoC och även in en framtida eventuell tjänst.
+* Under PoC behöver också devops-ansvarig från nära samarbetespartner Digg, Trafikverket ha ett konto på runner-maskin (ej root) för att kunna ändra konfiguration och felsöka runner-applikationen, utan att behöva beställa av FK och belasta FK konstant. Denna del är endast giltig under PoC. I en riktig tjänst 
+
+#Säkerhet och drift under PoC
+Säkerhetsnivå. PoC-miljön ska ha tillräcklig säkerhet för att utvärderingen ska vara meningsfull, men omfattas inte av produktionskrav. Säkerhetsramverket i Rapport 1.0.0, Bilaga B – med referenser till ISO 27001, OWASP, OpenSSF och OpenChain – används som referens för utvärderingen, inte som certifierings- eller efterlevnadskrav under PoC:en.
+Drift. PoC-miljön följer samma driftvillkor som övriga FKIT-testmiljöer. Omstarter och underhåll genomförs på kontorstid och planeras utifrån driftorganisationens förutsättningar.
+Sårbarhetshantering. Forgejo och runners patchas inom rimlig tid, utan ett skarpt SLA. CVE-bevakning och faktiska åtgärdstider dokumenteras och används som underlag i utvärderingen.
+Backup. Respektive kodförrådsägare ansvarar för att kod och annan relevant data är säkrad. PoC:en prövar inte en gemensam backupmodell.
+Loggning. Åtgärder i Git-data, ärenden, kodbidrag och administration loggas med Forgejos inbyggda loggning. Loggar sparas under PoC-perioden och kan användas som utvärderingsunderlag.
+Hemligheter. Secrets hanteras med Forgejos inbyggda funktioner på repo- och organisationsnivå.
+Säkra CI/CD-pipelines. Säkra och återanvändbara pipelines är en central del av PoC:en. Digg tar fram referensmallar med bland annat SAST/SCA, signering, hemlighetshantering, branch protection och obligatorisk kodgranskning, med relevanta kontroller och verktyg från OWASP, OpenSSF och OpenChain.
 
 # Avgränsning
 PoC:en är en utvärderingsmiljö, inte en produktionstjänst. 
