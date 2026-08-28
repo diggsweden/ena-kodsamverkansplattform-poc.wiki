@@ -1,4 +1,4 @@
-Deltagare: Jesper Andersson (FK), Josef Andersson (Digg), Erik van Zwoll (Trafikverket), Pelle Hansen (FK), Josef (FK), Maria Dalhage (Af)
+Deltagare: Jesper Andersson (FK), Josef Andersson (Digg), Erik van Zwoll (Trafikverket), Pelle Hansen (FK), Josef Nordin (FK), Maria Dalhage (Af)
 
 ## Agenda:
 * Hantering av mötesanteckningar
@@ -24,9 +24,7 @@ Både  Open Project och Xwiki planeras att lanseras i SAFOS som tänkta erbjudan
 ### Info om kodsamverkansplattform som satts upp inom Verksamt
 FK träffade 27/8 Bolagsverket för att ta del av erfarenheter från deras befintliga kodsamverkansplattform. Plattformen används för gemensam utveckling inom verksamt.se, främst av Bolagsverket, Skatteverket, Tillväxtverket och SCB.
 
-Lösningen bygger på egeninstallerad GitLab, Kubernetes och Docker-runners. Genom GitLab får de säkerhetsskanning, men också relativt tung drift och licenskostnader per användare. Åtkomst sker via AD och vitlistning, medan användarhanteringen är manuell.
-
-Gällande SSH har Verksamt ett mer komplicerat inloggsförfarande än vi och de kräver VPN-inloggning.
+Josef Nordin sammanfattade mötet.
 
 Erfarenheterna från dem är relevanta för vår PoC, särskilt kring drift, säkerhet, behörigheter, användarhantering och licenser. Det finns inga krockar mellan de olika projekten.
 
