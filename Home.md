@@ -136,6 +136,15 @@ Datum | Milstolpe | Möte | Deltagare | Syfte / resultat
 20-nov | M6 – Resultat och gap | Resultat- och gapworkshop | PoC-team + myndigheternas   representanter | Bedöma resultaten mot   utvärderingskriterierna och identifiera kvarstående tekniska,   organisatoriska, juridiska och tjänstemässiga gap.
 Dec/jan | M7 – Slutsatser och   rekommendation | Slutrapportering | ENA + PoC-ledning + relevanta   representanter | Presentera samlad slutsats,   kvarstående gap och möjliga alternativ inför 2027. Skapa underlag för   fortsatt dialog och beslut – inte fatta själva 2027-beslutet.
 
+# Möten
+Veckovisa PoC-möten
+
+Under hela PoC-perioden genomförs veckovisa arbetsmöten för att följa upp framdrift, lösa hinder och planera nästa steg. Varje möte följer en återkommande struktur:
+
+* Status och framdrift 
+* Test och utvärdering 
+* Frågor, risker och hinder
+* Nästa steg: vilka aktiviteter ska genomföras till nästa möte?
 
 ## Ytterligare inbokade möten
 
