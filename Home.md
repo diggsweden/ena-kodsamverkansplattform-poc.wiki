@@ -137,7 +137,7 @@ Datum | Milstolpe | Möte | Deltagare | Syfte / resultat
 Dec/jan | M7 – Slutsatser och   rekommendation | Slutrapportering | ENA + PoC-ledning + relevanta   representanter | Presentera samlad slutsats,   kvarstående gap och möjliga alternativ inför 2027. Skapa underlag för   fortsatt dialog och beslut – inte fatta själva 2027-beslutet.
 
 # Möten
-Veckovisa PoC-möten
+## Veckovisa arbetsgruppsmöten
 
 Under hela PoC-perioden genomförs veckovisa arbetsmöten för att följa upp framdrift, lösa hinder och planera nästa steg. Varje möte följer en återkommande struktur:
 
