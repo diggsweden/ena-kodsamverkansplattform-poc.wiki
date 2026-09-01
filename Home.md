@@ -137,6 +137,10 @@ Datum | Milstolpe | Möte | Deltagare | Syfte / resultat
 Dec/jan | M7 – Slutsatser och   rekommendation | Slutrapportering | ENA + PoC-ledning + relevanta   representanter | Presentera samlad slutsats,   kvarstående gap och möjliga alternativ inför 2027. Skapa underlag för   fortsatt dialog och beslut – inte fatta själva 2027-beslutet.
 
 
+## Ytterligare inbokade möten
 
+9 september: Arbetsförmedlingen hostar CIO-nätverksträff tema Open source.
+
+23 november: NOSAD-event på tema digital handlingsfrihet. Internetstiftelsen.  
 
 
