@@ -114,6 +114,8 @@ Under hösten 2026 bildas en arbetsgrupp med representanter från Digg, Trafikve
 
 * Frivilliga myndigheter deltar i PoC:en genom att spegla publika repositories från sina befintliga kodmiljöer till PoC-instansen. Originalen ligger kvar i respektive miljö. På så sätt skapas realistiska förutsättningar för test och utvärdering, samtidigt som PoC:en kan avvecklas utan påverkan på verksamhetskritisk kod eller data.
 
+Vi vänder oss i första hand till de myndigheter som delar kod i EU Open Source Solutions Catalogue. Eftersom detta är en teknisk PoC är det en målgrupp som är relativt enkel att onboarda och som redan har erfarenhet av öppna projekt. De kan också bidra med värdefulla erfarenheter och perspektiv i dialogen, även på EU-nivå. Alla ska naturligtvis få insyn i arbetet och komma med input.
+
 Berörda aktörer har relevant insyn och administratörsbehörighet – PoC:en ska just pröva hur ansvar och roller kan fördelas i en framtida gemensam tjänst.
 
 ## Tillkommande myndigheter under PoC:en
