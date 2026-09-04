@@ -7,24 +7,33 @@ Antecknare: Maria
 ## Anteckningar
 
 **Status och framdrift**
+
 Försäkringskassan: För testmiljö - Server på plats med konfigurerade brandväggskonfig. Installation planeras vara klart i nästa vecka. 
+
 Trafikverket: Labbmiljö uppe, men hantering av spegling avses göras näta vecka. Bjuder in fysiskt till Träff i Stockholm för att dema M1. 17 sep kl 15:00-16:00. De som deltar behöver innan 15 sep inkomma med namn, orgmail till Erik. Statskontoret (Per Weijnitz) bjuds in till detta möte.
+
 Maria: Möte med Malin och kommunikation och webbinar, tagit fram presentation till CIO-nätverk 9 sep, jobbat igenom workshopspår till event 23 november som Internetstiftelsen hostar. Kommer i veckan att ta fram en inbjudan till den 24 september, Af hostar mötet.
 
 **Behöver vi uppdatera möteslistan?**
+
 Vi ändrade M1 till 17 september och låter Trafikverket hålla ett fysiskt möte.
+
 Vi justerade några milstolpedatum i november och december för att skapa mer utrymmer för arbete.
 
-* Ena-beslut
+**Ena-beslut**
+
 Malin tar fram en version som skickas till gruppen.
 
-* Öppet webbinar i november istället för Ena taktiska möte?
+**Öppet webbinar i november istället för Ena taktiska möte?**
+
 Malin bad oss att fundera på om vi will ha ett webinar för att dra status och erfarenheter. Vi funderar till nästa möte om vi vill ha detta i Sundsvall eller Stockholm och vilka vi avser att bjuda in.
 
-* Text till 23 november Internetstiftelsen
+**Text till 23 november Internetstiftelsen**
+
 Ok från gruppen. Maria Skickar till Johan Linåker.
 
-* Vad som presenteras 9 september på CIO-mötet
+**Vad som presenteras 9 september på CIO-mötet**
+
 Maria visade preliminärt bildspel. Ok på innehållet från gruppen. Det finns osäkerheter kring förvaltningsmodell framåt (Vilken myndigheter kommer att leverera tjänsten och finns detta i instruktionerna? är avgränsat. Vi behöver vara tydliga med att denna arbetsgrupp endast driver PoC utifrån "governance". 
 
 *Vilka bjuds in till mötet 24 september?*
