@@ -10,7 +10,13 @@ Antecknare: Maria
 
 Försäkringskassan: För testmiljö - Server på plats med konfigurerade brandväggskonfig. Installation planeras vara klart i nästa vecka. 
 
-Trafikverket: Labbmiljö uppe, men hantering av spegling avses göras näta vecka. Bjuder in fysiskt till Träff i Stockholm för att dema M1. 17 sep kl 15:00-16:00. De som deltar behöver innan 15 sep inkomma med namn, orgmail till Erik. Statskontoret (Per Weijnitz) bjuds in till detta möte.
+Trafikverket: Labbmiljö uppe, men hantering av spegling avses göras näta vecka. 
+Erik bjuder in fysiskt till Träff i Stockholm för att dema M1. 17 sep kl. 13:30-15:30. Det är ett rum som skrivet tar 30 personer.
+
+För att Erik ska kunna boka fika så behöver han  namn, org + mail senast 15/9
+
+Kontoret ligger på Solna strandväg 98 konf rummet heter New York
+
 
 Maria: Möte med Malin och kommunikation och webbinar, tagit fram presentation till CIO-nätverk 9 sep, jobbat igenom workshopspår till event 23 november som Internetstiftelsen hostar. Kommer i veckan att ta fram en inbjudan till den 24 september, Af hostar mötet.
 
