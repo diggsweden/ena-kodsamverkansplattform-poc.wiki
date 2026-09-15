@@ -10,10 +10,13 @@ Utifrån modellen diskuterades att tjänsteägare blir den nya Digitaliseringsmy
 ## Labbmiljö
 Trafikverket har labbmiljön på plats och demade hur lätt det vara att spegla repon från Forgeo. 
 
+## Fysiskt möte på Trafikverket 
+För de som är på plats i Stockholm anordnar trafikverket en sittning 17 september kl 13.30-15.30. 
+
 ## Onboardingmöte 24 september
 Maria adresserade sandlistan till onboardingmötet 24 september. Ber deltagarna skicka kallelsen vidare till berörda om det finns fler. 
 
-## 23 november
+## 23 november möte på Internetstiftelsen
 Maria informerade om mötesspåret den 23 november på Internetstiftelsen och att uppdaterat underlag skickats in. 
 
 ## Uppdrag Digitaliseringsmyndigheten
