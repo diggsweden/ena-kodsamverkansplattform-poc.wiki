@@ -90,8 +90,8 @@ Säker utveckling är ett huvudfokus. Vi vill bygga in säkerhet i CI-flödet oc
 Ja. Vi delar erfarenheter med europeiska länder som har eller utvecklar kodsamverkansplattformar. Vi undersöker också hur plattformarna kan samverka och utbyta kod mellan länderna.
 
 ## Arbetet framåt
-* Projektet dokumenteras på GitHub och speglas till Forgejos testmiljö
-* Sunet kan erbjuda Matrix som kommunikationskanal om användarna skapar eduID. Behovet att kunna kommunicera i ett chattverktyg är stort.
+* Projektet dokumenteras på GitHub och speglas till Forgejos testmiljö som försäkringskassan sätter upp. Eftersom den miljön i praktiken är uppe så behöver inte projektet använda labbmiljön som Trafikverket visade. Den används endast som labbmiljö för arbtsgruppen.
+* Sunet kan erbjuda Matrix som kommunikationskanal om användarna skapar eduID. Behovet att kunna kommunicera i ett chattverktyg är stort.Arbetsgruppen återkommermed instruktioner.
 * Inbjudna öppna projekt kommer att en checklista för utvärderingen av Forgejo i Försäkringskassans testmiljö. 
 * Försäkringskassan kommer att sätta upp lokala konton för testmiljön. 
 * Ett mejl går ut när Försäkringskassans testmiljö är tillgänglig, ungefär i början på oktober.
