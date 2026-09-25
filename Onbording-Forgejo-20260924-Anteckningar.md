@@ -1,7 +1,7 @@
 
 # Anteckningar onboadingmöte kodsamverkansplattform 
 
-**Datum:**2026-09-24 kl. 9:00-11:00
+**Datum:** 2026-09-24 kl. 9:00-11:00
 
 **Plats:** Arbetsförmedlingens HK i Solna och på distans.
 
@@ -34,7 +34,7 @@ Maria Dalhage, Arbetsförmedlingen
 
 ## Dagordning  
 (justerad från den i kallelsen)
-* 9:00-10:10 Introduktion till PoC:en (Josef Andersson Digg) och frågor
+* 9:00-10:10 Introduktion till PoC:en samt frågor (Josef Andersson Digg, Maria Dalhage Arbetsförmedlingen)
 * 10:10-10:30 Fika
 * 10:30-11:00 Onboarding i Forgejo (Erik van Zwoll)
 * 11:00-11:30 Arbete framåt (Maria Dalhage)
@@ -95,4 +95,8 @@ Ja. Vi delar erfarenheter med europeiska länder som har eller utvecklar kodsamv
 * Arbetsgruppen tar fram en checklista för utvärderingen av Forgejo. 
 * Ett mejl går ut när Försäkringskassans testmiljö är tillgänglig.
 * Kommer du inte åt Labbmiljön kontakta erik.van-zwoll@trafikverket.se
-* Den kod som speglas behöver också dokumenteras i offentligkod.se
+* Den kod som speglas behöver också dokumenteras i offentligkod.se (https://offentligkod.se)
+
+## Bilagor
+
+
