@@ -36,17 +36,17 @@ Deltagare:
 (justerad från den i kallelsen)
 * 9:00-10:10 Introduktion till PoC:en samt frågor (Josef Andersson Digg, Maria Dalhage Arbetsförmedlingen)
 * 10:10-10:30 Fika
-* 10:30-11:00 Onboarding i Forgejo (Erik van Zwoll)
+* 10:30-11:00 Introduktion till Forgejo (Erik van Zwoll)
 * 11:00-11:30 Arbete framåt (Maria Dalhage)
 
 ##Sammanfattning av dagen
 23 personer från sju myndigheter träffades. Syftet med mötet är att introducera deltagande myndigheter till PoC:en och den gemensamma Forgejo-miljön.
 
-Målet med mötet är att deltagarna ska kunna komma igång i Forgejo, få tillgång till sin myndighetsyta och spegla ett eller flera publika repos från GitHub eller GitLab.
+Målet med mötet är att deltagarna ska kunna bekanta sig med Forgejo, få tillgång till sin myndighetsyta och spegla ett eller flera publika repos från GitHub eller GitLab.
 
-Speglingen innebär inte migrering. Originalet ligger kvar i myndighetens befintliga kodmiljö.
+Speglingen innebär inte migrering under PoC:en. Originalet ligger kvar i myndighetens befintliga kodmiljö.
 
-Projektet dokumenteras löpande på GitHub, mend spegling till Labbmiljön. 
+Projektet dokumenteras löpande på GitHub.
 
 ## Diskussioner och frågor
 ### Enkel eller dubbelriktad spegling? 
@@ -90,13 +90,14 @@ Säker utveckling är ett huvudfokus. Vi vill bygga in säkerhet i CI-flödet oc
 Ja. Vi delar erfarenheter med europeiska länder som har eller utvecklar kodsamverkansplattformar. Vi undersöker också hur plattformarna kan samverka och utbyta kod mellan länderna.
 
 ## Arbetet framåt
-* Projektet dokumenteras på GitHub och speglas till Forgejos labbmiljö. 
-* Sunet kan erbjuda Matrix som kommunikationskanal om användarna skapar eduID. 
-* Arbetsgruppen tar fram en checklista för utvärderingen av Forgejo. 
-* Ett mejl går ut när Försäkringskassans testmiljö är tillgänglig.
-* Kommer du inte åt Labbmiljön kontakta erik.van-zwoll@trafikverket.se
+* Projektet dokumenteras på GitHub och speglas till Forgejos testmiljö
+* Sunet kan erbjuda Matrix som kommunikationskanal om användarna skapar eduID. Behovet att kunna kommunicera i ett chattverktyg är stort.
+* Inbjudna öppna projekt kommer att en checklista för utvärderingen av Forgejo i Försäkringskassans testmiljö. 
+* Försäkringskassan kommer att sätta upp lokala konton för testmiljön. 
+* Ett mejl går ut när Försäkringskassans testmiljö är tillgänglig, ungefär i början på oktober.
 * Den kod som speglas behöver också dokumenteras i offentligkod.se (https://offentligkod.se)
+* Arbetsgruppen för PoC:en träffas varje fredag för att stämma av arbetet och följa progress.
 
-## Bilagor
+
 
 
