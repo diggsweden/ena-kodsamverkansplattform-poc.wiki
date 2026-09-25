@@ -8,29 +8,29 @@
 **Protokollförare:** Maria Dalhage
 
 Deltagare:
-Björn Molin, Digg
-Mikael Edlund, Digg
-André Nilsson, Digg
-Josef Andersson,Digg
-Niklas Kjellin, Digg
-Erik van Zwoll, Trafikverket
-Sebastian, Trafikverket
-Jesper Andersson, Försäkringskassan       
-Josef Nordin, Försäkringskassan
-Hans Bergkvist, Försäkringskassan
-Jens Persson, Skatteverket
-Mikael Nordin, Sunet
-Per Weijnitz, Statskontoret
-David Hall, Statskontoret	
-Tolga Türkoglu, Arbetsförmedlingen
-Perham Panbehchi, Arbetsförmedlingen
-Magnus Brodén, Arbetsförmedlingen
-Andrea Berglund, Arbetsförmedlingen
-Hans Ahlqvist, Arbetsförmedlingen
-Anton Wiklund, Arbetsförmedlingen
-Jonas Södergren, Arbetsförmedlingen
-Johan Oelrich, Arbetsförmedlingen
-Maria Dalhage, Arbetsförmedlingen
+* Björn Molin, Digg
+* Mikael Edlund, Digg
+* André Nilsson, Digg
+* Josef Andersson,Digg
+* Niklas Kjellin, Digg
+* Erik van Zwoll, Trafikverket
+* Sebastian, Trafikverket
+* Jesper Andersson, Försäkringskassan       
+* Josef Nordin, Försäkringskassan
+* Hans Bergkvist, Försäkringskassan
+* Jens Persson, Skatteverket
+* Mikael Nordin, Sunet
+* Per Weijnitz, Statskontoret
+* David Hall, Statskontoret	
+* Tolga Türkoglu, Arbetsförmedlingen
+* Perham Panbehchi, Arbetsförmedlingen
+* Magnus Brodén, Arbetsförmedlingen
+* Andrea Berglund, Arbetsförmedlingen
+* Hans Ahlqvist, Arbetsförmedlingen
+* Anton Wiklund, Arbetsförmedlingen
+* Jonas Södergren, Arbetsförmedlingen
+* Johan Oelrich, Arbetsförmedlingen
+* Maria Dalhage, Arbetsförmedlingen
 
 ## Dagordning  
 (justerad från den i kallelsen)
