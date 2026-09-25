@@ -1,6 +1,6 @@
 Deltagare: Josef Andersson (Digg), Erik van Zwoll (Trafikverket), Pelle Hansen (FK), Josef Nordin (FK), Maria Dalhage (Af), Anton Wiklund (Af)
 
-## Statusuppdatering
+**Statusuppdatering**
 Försäkringskassan: 
 - Testmiljön är nu tillgänglig i tid med satt milstolpe. Josef har fått inloggningsuppgifter.
 - SSH aktiveras i början på nästa vecka
