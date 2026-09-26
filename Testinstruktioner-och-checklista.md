@@ -15,14 +15,31 @@ Testa utifrån era egna projekt och arbetssätt. Alla punkter behöver inte vara
 Vid spegling: testa vad som händer med historik, branches, tags, ändringar och konflikter.
 Dokumentera manuella steg, oklarheter, fel och behov av stöd.
 Ange gärna vilken miljö, konfiguration och typ av användare som använts när det påverkar resultatet.
-Resultat
 
-Använd följande status:
+## Hur ska vi dokumentera?
 
-🟢 Fungerar – fungerar enligt förväntan
-🟡 Behöver utvecklas – fungerar delvis, kräver workaround eller behöver utredas
-🔴 Fungerar inte – fungerar inte eller kan inte genomföras
+För varje genomfört test, dokumentera kort:
 
+Vad testade vi?
+Beskriv testet och gärna vilket repository eller scenario som användes.
+
+Hur gick det?
+🟢 Fungerar · 🟡 Behöver utvecklas · 🔴 Fungerar inte
+
+Vad fungerade inte eller var oklart?
+Beskriv problem, begränsningar eller oklarheter.
+
+Krävs manuella steg eller särskilt stöd?
+Beskriv workaround, konfiguration eller stöd från driftorganisationen.
+
+Vad behöver lösas inför en eventuell gemensam tjänst?
+Beskriv sådant som behöver utvecklas, förtydligas eller beslutas.
+
+**Viktigt**
+
+Testresultaten behöver inte vara omfattande. Konkreta erfarenheter från faktiska testfall är mer värdefulla än generella omdömen. Målet är att identifiera vilka tekniska funktioner och arbetssätt som fungerar för samverkan mellan organisationer och vilka förutsättningar som behöver finnas för en eventuell gemensam tjänst.
+
+# Checklista
 ## 1. Åtkomst och inloggning
 
 Testa hur åtkomst och behörigheter fungerar för både läsare och bidragsgivare.
@@ -69,7 +86,7 @@ Testa ett kodbidrag över organisationsgränsen.
 
 Dokumentera särskilt: vad som fungerar mellan organisationerna och var ansvar, behörigheter eller arbetssätt blir otydliga.
 
-4. Enkelriktad spegling
+## 4. Enkelriktad spegling
 
 Testa spegling mellan Forgejo och en extern Git-plattform.
 
@@ -82,7 +99,7 @@ Testa spegling mellan Forgejo och en extern Git-plattform.
 
 Dokumentera: hur speglingen startas, hur ändringar hanteras och vilka manuella steg som krävs.
 
-5. Dubbelriktad spegling
+## 5. Dubbelriktad spegling
 
 Testa ett scenario där ändringar kan göras i båda miljöerna.
 
@@ -98,7 +115,7 @@ Testa ett scenario där ändringar kan göras i båda miljöerna.
 
 Dokumentera särskilt: vad som händer när båda miljöerna ändras samtidigt och hur konflikter behöver hanteras.
 
-6. CI/CD och säker utveckling
+## 6. CI/CD och säker utveckling
 
 Testa de delar av CI/CD-flödet som är relevanta för projektet.
 
@@ -115,7 +132,7 @@ Testa de delar av CI/CD-flödet som är relevanta för projektet.
 
 Dokumentera: vilka funktioner som fungerar direkt, vilka som kräver konfiguration och vilka verktyg eller manuella steg som behövs.
 
-7. Pages och publicering
+## 7. Pages och publicering
 
 Testa publicering av projektets resultat.
 
@@ -126,7 +143,7 @@ Testa publicering av projektets resultat.
 
 Dokumentera: hur publiceringen går till och om det finns begränsningar kring åtkomst eller distribution.
 
-8. Säkerhet och spårbarhet
+## 8. Säkerhet och spårbarhet
 
 Testa om aktiviteter och säkerhetshändelser går att följa upp.
 
@@ -140,7 +157,7 @@ Testa om aktiviteter och säkerhetshändelser går att följa upp.
 
 Dokumentera: vilken spårbarhet som finns och vad som behöver kompletteras för att stödja säker förvaltning.
 
-9. Drift och användbarhet
+## 9. Drift och användbarhet
 
 Bedöm hur plattformen fungerar i praktisk användning.
 
@@ -155,27 +172,5 @@ Bedöm hur plattformen fungerar i praktisk användning.
 
 Dokumentera: sådant som påverkar den praktiska användningen, exempelvis prestanda, stabilitet, felsökning och behov av användarstöd.
 
-## 10. Dokumentera resultatet
-
-För varje genomfört test, dokumentera kort:
-
-Vad testade vi?
-Beskriv testet och gärna vilket repository eller scenario som användes.
-
-Hur gick det?
-🟢 Fungerar · 🟡 Behöver utvecklas · 🔴 Fungerar inte
-
-Vad fungerade inte eller var oklart?
-Beskriv problem, begränsningar eller oklarheter.
-
-Krävs manuella steg eller särskilt stöd?
-Beskriv workaround, konfiguration eller stöd från driftorganisationen.
-
-Vad behöver lösas inför en eventuell gemensam tjänst?
-Beskriv sådant som behöver utvecklas, förtydligas eller beslutas.
-
-**Viktigt**
-
-Testresultaten behöver inte vara omfattande. Konkreta erfarenheter från faktiska testfall är mer värdefulla än generella omdömen. Målet är att identifiera vilka tekniska funktioner och arbetssätt som fungerar för samverkan mellan organisationer och vilka förutsättningar som behöver finnas för en eventuell gemensam tjänst.
 
 
