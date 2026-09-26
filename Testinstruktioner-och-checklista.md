@@ -1,4 +1,5 @@
 # Testinstruktioner och checklista – Forgejo PoC
+[Ett första utkast - endast förslag]
 ## Syfte
 
 Syftet med testningen är att få en praktisk bild av hur Forgejo fungerar som plattform för samverkan kring öppen källkod mellan offentliga organisationer.
