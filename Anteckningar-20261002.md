@@ -5,18 +5,18 @@
 
 
 Fokus för detta tillfälle var teknik och arkitektur.
-Eftersom Sunet (Micke) har erfarenhet av att drifta Forgejo passar berättade man om sina erfarenheter.
+Eftersom Sunet (Micke) har erfarenhet av att drifta Forgejo berättade man om sina erfarenheter och framtida planer.
 Flera deltagare från digitala identietsplånboken lyssnade även in.
 
 I stor har driften fungerat smidigt, kanske smidigare än tyngre alternativ
 men forgejo har några små egenheter som visar sig vid större skalning.
-Vi ser det inte som  problem i närtid, och det finns avgreningar (fokuserar) som föreslagit lösningar på det. <BS>https://codefloe.com/codefloe/forgejo-codefloe, se High Availability.
+Vi ser det inte som  problem i närtid, och det finns avgreningar (fokuserar) som föreslagit lösningar på detta . <BS>https://codefloe.com/codefloe/forgejo-codefloe, se High Availability-ärendet
 
 
 Vi resonerar som så att om problemet kvarstår i framtiden kan man antingen undersöka avgreningen eller se om man gemensamt kan lösa det.
 
 
-Josef visade en lista över applikationsegenheter i Forgejo, <BS>https://itiquette.codeberg.page/posts/codeberg-missing-features/ men utvärderingen ska uppdateras inför Forgejo 17.
+Josef visade en lista över säkerhet och applikationsegenheter i Forgejo, <BS>https://itiquette.codeberg.page/posts/codeberg-missing-features/ men utvärderingen ska uppdateras inför Forgejo 17, alla är inte längre aktuella.
 
 Micke (Sunet) är intresserad av att vara med framöver på denna utveckling och kommer att medverka i framtiden.
 
