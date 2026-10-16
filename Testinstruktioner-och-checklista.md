@@ -1,46 +1,35 @@
 # Testinstruktioner och checklista – Forgejo PoC
 [Ett första utkast - endast förslag]
-## Syfte
 
-Syftet med testningen är att få en praktisk bild av hur Forgejo fungerar som plattform för samverkan kring öppen källkod mellan offentliga organisationer.
+# Förslag 1 Checklista som användarfall
+Användarfall: Myndighet speglar sitt öppna repository till Forgejo
+Syfte: Göra myndighetens befintliga öppna kod tillgänglig via Forgejo utan att flytta utveckling och förvaltning från originalplattformen.
 
-Testa utifrån era egna projekt och arbetssätt. Alla punkter behöver inte vara relevanta för alla projekt. Det är lika viktigt att dokumentera sådant som inte fungerar, är oklart eller kräver manuella steg som sådant som fungerar.
+Scenario och testpunkter
+1. Spegla repository – Myndigheten konfigurerar spegling från GitHub eller GitLab till Forgejo. Kod, historik, branches och tags ska följa med och uppdateras.
+2. Tillgängliggöra kod – Allmänheten ska kunna läsa och klona koden utan inloggning. Originalrepo, licens och instruktioner för att bidra ska vara tydliga.
+3. Hantera kodbidrag – Användare ska kunna föreslå ändringar via originalplattformens ordinarie arbetsflöde. Granskning och merge sker där, och accepterade ändringar speglas till Forgejo.
+4. Hantera fel – Myndigheten ska kunna upptäcka och felsöka misslyckad eller fördröjd spegling.
+5. Säkerställa säkerhet och spårbarhet – Endast avsett publikt innehåll ska exponeras. Det ska gå att följa upp speglingsstatus och relevanta händelser.
+6. Bedöma vidare funktionalitet – Undersök behovet av dubbelriktad spegling, CI/CD, automatiserade tester och andra utvecklingsverktyg.
+Resultat: Underlag för att bedöma om Forgejo fungerar som kompletterande plattform för att tillgängliggöra myndighetens öppna kod, samt vilka tekniska och organisatoriska förutsättningar som krävs.
 
-## Så genomför ni testningen
-* Använd ett verkligt eller representativt repository. 
-* Testa gärna med användare från olika organisationer.
-* Testa både webbgränssnittet och Git-klienten, exempelvis Git via SSH.
-* Testa hela arbetsflöden, exempelvis klona → branch → push → pull request → kodgranskning → godkännande → merge.
-* Testa behörigheter och roller där det är relevant.
+Användarfall: Myndighet dubbelriktar spegling av repository mellan Forgejo och GitHub/GitLab
 
-Vid spegling: testa vad som händer med historik, branches, tags, ändringar och konflikter.
-Dokumentera manuella steg, oklarheter, fel och behov av stöd.
-Ange gärna vilken miljö, konfiguration och typ av användare som använts när det påverkar resultatet.
+Syfte: Undersöka om ett repository kan speglas i båda riktningarna mellan myndighetens befintliga Git-plattform och Forgejo, så att ändringar i båda miljöerna kan hanteras.
 
-## Hur ska vi dokumentera?
+Scenario och testpunkter
+1. Konfigurera dubbelriktad spegling – Myndigheten kopplar ihop ett repository i Forgejo med motsvarande repository i GitHub eller GitLab.
+2. Spegla ändringar – Gör ändringar i respektive plattform och kontrollera att de överförs korrekt, inklusive historik, branches och tags.
+3. Hantera kodbidrag – Testa hur kodgranskning och pull requests hanteras när ändringar initieras i olika plattformar.
+4. Hantera samtidiga ändringar – Gör ändringar i båda miljöerna och undersök hur konflikter upptäcks och löses.
+5. Säkerställa spårbarhet – Kontrollera att ändringarnas ursprung är tydligt och att det går att avgöra vilken version som gäller.
+6. Hantera fel – Testa hur misslyckad spegling upptäcks, felsöks och återställs.
+Resultat: Underlag för att bedöma om dubbelriktad spegling fungerar tekniskt och organisatoriskt, vilka begränsningar som finns och hur kodgranskning, konflikthantering och ansvar bör utformas.
 
-För varje genomfört test, dokumentera kort:
 
-Vad testade vi?
-Beskriv testet och gärna vilket repository eller scenario som användes.
+# Förslag 2 Checklista per funktion
 
-Hur gick det?
-🟢 Fungerar · 🟡 Behöver utvecklas · 🔴 Fungerar inte
-
-Vad fungerade inte eller var oklart?
-Beskriv problem, begränsningar eller oklarheter.
-
-Krävs manuella steg eller särskilt stöd?
-Beskriv workaround, konfiguration eller stöd från driftorganisationen.
-
-Vad behöver lösas inför en eventuell gemensam tjänst?
-Beskriv sådant som behöver utvecklas, förtydligas eller beslutas.
-
-**Viktigt**
-
-Testresultaten behöver inte vara omfattande. Konkreta erfarenheter från faktiska testfall är mer värdefulla än generella omdömen. Målet är att identifiera vilka tekniska funktioner och arbetssätt som fungerar för samverkan mellan organisationer och vilka förutsättningar som behöver finnas för en eventuell gemensam tjänst.
-
-# Checklista
 ## 1. Åtkomst och inloggning
 
 Testa hur åtkomst och behörigheter fungerar för både läsare och bidragsgivare.
