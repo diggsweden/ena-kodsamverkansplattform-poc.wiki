@@ -134,8 +134,8 @@ Datum | Milstolpe | Möte | Deltagare | Syfte / resultat
 24-sep | M2 – Onboarding och första   användning | Myndighetsträff på Arbetsförmedlingen | Tekniska representanter,   och  ansvariga | Gemensam genomgång av   anslutning, onboarding, repospegling och arbetssätt i Forgejo. Säkerställa   att deltagande myndigheter kan komma igång.
 25-sep | M3 – Gemensam testmiljö etablerad | Teknisk avstämning | PoC-team | Verifiera att testmiljön hos   Försäkringskassan är etablerad och att den tekniska grundplattformen är redo   för fortsatt testning.
 27-okt | M4 – Första testresultat | Erfarenhets- och frågemöte | PoC-team + deltagande   myndigheter | Samla erfarenheter från de   första testerna. Identifiera hinder, behov och frågor som behöver fördjupas   under resten av PoC:en.
-20-nov | M5 – Lägesbild och strategisk dialog  | ENA – lägesbild | ENA/ledning + PoC-ledning | Presentera vad PoC:en hittills   visar om teknik, säkerhet, drift, arbetssätt och myndighetssamverkan.   Diskutera möjliga vägar framåt 2027.
-14-dec | M6 – Resultat och gap | Resultat- och gapworkshop | PoC-team + myndigheternas   representanter | Bedöma resultaten mot   utvärderingskriterierna och identifiera kvarstående tekniska,   organisatoriska, juridiska och tjänstemässiga gap.
+23-nov | M5 – Lägesbild och strategisk dialog  |workshop via NOSAD| Myndigheter och kommunder | Presentera vad PoC:en hittills   visar om teknik, säkerhet, drift, arbetssätt och myndighetssamverkan.   Diskutera möjliga vägar framåt 2027.
+14-dec ? | M6 – Resultat och gap | Resultat- och gapworkshop | PoC-team + myndigheternas   representanter | Bedöma resultaten mot   utvärderingskriterierna och identifiera kvarstående tekniska,   organisatoriska, juridiska och tjänstemässiga gap. 
 Dec/jan | M7 – Slutsatser och   rekommendation | Slutrapportering | ENA + PoC-ledning + relevanta   representanter | Presentera samlad slutsats,   kvarstående gap och möjliga alternativ inför 2027. Skapa underlag för   fortsatt dialog och beslut – inte fatta själva 2027-beslutet.
 
 # Möten
@@ -150,10 +150,10 @@ Under hela PoC-perioden genomförs veckovisa arbetsmöten för att följa upp fr
 
 ## Ytterligare inbokade möten
 
-9 september: Arbetsförmedlingen hostar CIO-nätverksträff tema Open source.
+* 9 september: Arbetsförmedlingen hostar CIO-nätverksträff tema Open source. [Genomfört]
 
-17 september: fysiskt möte hos Trafikverket för milstolpe 1. Namn och orgmailadress senast 15 sept till Erik.
+* 17 september: fysiskt möte hos Trafikverket för milstolpe 1. Namn och orgmailadress senast 15 sept till Erik. [Genomfört]
 
-23 november: NOSAD-event på tema digital handlingsfrihet. Internetstiftelsen.  
+* Ena-avstämning 20 november ersätts med event NOSAD-event på Internetstiftelsen den 23 november på temat digital rådighet. 
 
 
