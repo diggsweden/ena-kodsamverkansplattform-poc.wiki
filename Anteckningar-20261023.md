@@ -1,4 +1,4 @@
-Deltagare: Jesper Andersson (FK), Josef Andersson (Digg), Erik van Zwoll (Trafikverket), Josef Nordin (FK), Maria Dalhage (Af)  
+Deltagare: Jesper Andersson (FK), Mikael Nordin (Sunet) Josef Andersson (Digg), Erik van Zwoll (Trafikverket), Josef Nordin (FK), Pelle Hansen (Fk) Maria Dalhage (Af), Erik Cederlund (FK)  
 
 Antecknare: Maria
 
