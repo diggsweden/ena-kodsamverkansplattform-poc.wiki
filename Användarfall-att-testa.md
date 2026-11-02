@@ -1,4 +1,4 @@
-# Testinstruktioner och checklista – Forgejo PoC
+# Användarfall att testa
 
 
 ## Användarfall 1: Spegla ett öppet repository från GitHub eller GitLab till Forgejo
