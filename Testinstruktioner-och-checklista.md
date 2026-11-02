@@ -6,7 +6,7 @@
 ### Syfte
 Undersöka hur en myndighet kan göra sitt befintliga öppna repository tillgängligt via Forgejo, samtidigt som utveckling och förvaltning fortsätter på originalplattformen.
 
-# ## Scenario och testpunkter
+### Scenario och testpunkter
 
 * A1: Konfigurera spegling – Ställ in spegling från GitHub eller GitLab till Forgejo. Kontrollera att kod, historik, grenar och taggar överförs och hålls uppdaterade.
 
