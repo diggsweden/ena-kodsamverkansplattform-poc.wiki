@@ -30,7 +30,7 @@ Diagrammet är uppdelat i tre zoner: deltagande aktörer (gul ruta uppe till vä
 Inom FKIT-miljön ligger applikationsservern (gul ruta till vänster), Pages-servern (blå ruta nedanför), CI/CD-motorn med sina tre runners (gröna rutor i mitten), container-/paketregistret samt det tre-delade lagringslagret (rosa rutor till höger). Runner C (macOS) är streckad eftersom den är osäker att tillhandahålla under PoC. Funktionella beskrivningar av varje komponent presenteras under komponenttabellen nedan. 
 Komponent | Beskrivning | Antal
 -- | -- | --
-Forgejo huvudinstallation | Kärnan i plattformen. Hanterar webbgränssnitt,   API:er (Forgejo REST, Git LFS, Container Registry), SSH för Git-operationer,   autentisering och CI/CD-orkestrering. Containerbaserad drift på Linux-server. | 1
+Forgejo huvudinstallation | Kärnan i plattformen. Hanterar webbgränssnitt,   API:er (Forgejo REST, Git LFS, Container Registry), SSH för Git-operationer,   autentisering och CI-orkestrering. Containerbaserad drift på Linux-server. | 1
 Pages-server | Separat   tjänst för Forgejo Pages – publicering av statisk dokumentation och   projektsidor direkt från kodförråd. Egen container/instans för att isolera   publik utlämning från huvudinstallationens admin-yta. | 1
 CI/CD-runners   (Forgejo Actions) | Tre dedikerade exekveringsmiljöer med medvetet   skilda arkitekturer för att täcka offentlig sektors byggbehov. | 3
 Lagring   (External Storage) | PostgreSQL   för metadata, S3-kompatibel objektlagring för LFS, paket och artefakter, samt   dedikerad volym för Git-data. | –
@@ -45,7 +45,7 @@ PoC:en ska utvärdera plattformens tekniska och praktiska förutsättningar. Bla
 
 * **Plattformens funktionalitet** – Git-repon, organisationer, team, issues, merge requests, kodgranskning, Pages, paketregister, API:er, autentisering och behörigheter.
 * **Drift och teknisk förvaltning** – loggning, patchning, lagring, runners, åtkomst och grundläggande säkerhetsprocesser i en svensk offentlig testmiljö.
-* **CI/CD och automatiserade kontroller** – säkra och återanvändbara flöden med automatiserade tester samt säkerhets- och kvalitetskontroller, exempelvis SAST/SCA, branch protection, signering och hantering av hemligheter, artefakter och paket.
+* **CI och automatiserade kontroller** – säkra och återanvändbara flöden med automatiserade tester samt säkerhets- och kvalitetskontroller, exempelvis SAST/SCA, branch protection, signering och hantering av hemligheter, artefakter och paket.
 * **Spegling och samverkan med befintliga kodmiljöer** – hur publika repos från GitHub och GitLab kan speglas och användas i PoC-miljön.
 * **Prestanda och stabilitet** – exempelvis byggtider, kötid, stabilitet och resursutnyttjande för olika runners och pipelines.
 * **Tekniska alternativ** – hur Forgejo står sig mot GitLab och andra relevanta alternativ utifrån en gemensam kravbild.
