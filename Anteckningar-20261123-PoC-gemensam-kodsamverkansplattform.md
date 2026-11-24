@@ -16,6 +16,7 @@ Diskussionerna handlade om möjligheterna med en gemensam kodsamverkansplattform
 * Forgejo har blivit funktionsrikt och samtidigt lättviktigt.
 * En gemensam plattform förutsätter en gemensam vilja att ställa om.
 * Kan federering av data bidra till ökad resiliens?
+* Kan vi sätta upp enkla riktlinjer redan från start för att maximera återanvändbarhet? Det blir lätt en massa repon som innehåller kundunik kod som därmed inte lätt kan återanvändas pga tex AF-branding, vilket innebär att det ibland vara svårt att sortera bland kundunik kod och generell kod som enkelt kan återanvändas av annan part.
 
 **Säkerhet, resiliens och tillit**
 * Öppen källkod kan också paketeras så att andra kan drifta den.
