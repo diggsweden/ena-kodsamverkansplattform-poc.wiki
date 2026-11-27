@@ -1,5 +1,7 @@
 Deltagare: Josef, Josef, Pelle, Erik, Erik, Maria, Mattias
 
+Antecknare: Maria
+
 Inför slutrapport: 
 * Vi förlänger mötet 11 december och bjuder in teamen som poc:ar för 2 timmars erfarenhetsutbyte och status.
 * Slutrapporten färdigställs i januari.
