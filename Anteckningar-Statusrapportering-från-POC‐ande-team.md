@@ -25,7 +25,7 @@ Deltagare:
 ## Introduktion
 Syftet med mötet att är att samla konkreta erfarenheter och fånga vilket stöd som behövs för att komma vidare.
 
-Mötet inleds med en kort status från PoC:en och de tester som hittills genomförts i den gemensamma kodsamverkansplattformen. Lärdomar och gap tas med i underlaget för PoC:ens slutrapport. Introduktionen stöds av en presentation.  
+Mötet inleds med en kort status från PoC:en och de tester som hittills genomförts i den gemensamma kodsamverkansplattformen. Lärdomar och gap tas med i underlaget för PoC:ens slutrapport. Introduktionen stöds av en presentation.  https://github.com/diggsweden/ena-kodsamverkansplattform-poc/blob/main/2026-12-11_Status_Kodsamverkansplattform.pptx
 
 Kommentarer från Försäkringskassan på arkitekturbild:
 * Idagsläget körs bara runner A. AMD-processor. 
