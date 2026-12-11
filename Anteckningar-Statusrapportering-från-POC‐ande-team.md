@@ -53,7 +53,7 @@ Josef motiverar valet av Forgejo med att produkten utvecklas snabbt och att comm
 ### Statskontoret
 pptx-to-quarto: GitHub användes som original och Forgejo som läskopia. Separata testförråd prövade även spegling från Forgejo till GitHub. Vissa tester kördes i privat uppsatt Forgejo 
 Issues, pull requests, reviews följde inte med. Rekommendationen är att hantera bidrag på GitHub och använda Forgejo som läskopia med en tydlig länk till originalet. Om båda plattformarna ändrar samma gren kan speglingen skriva över ändringar.
-Statskontoret har tagit fram en testrapport.
+Statskontoret har tagit fram en testrapport. https://github.com/diggsweden/ena-kodsamverkansplattform-poc/blob/main/2026-12-11_Status_Statskontoret.pdf
 
 ### Sunet
 SUNET har använt Forgejo i flera år och avser att testa federering. De har speglat GitHub-repon till Forgejo och hanterat pull requests där.
