@@ -5,22 +5,22 @@ Plats: digitalt
 Protokollförare: Maria Dalhage
 
 Deltagare:
-Björn Molin, Digg
-André Nilsson, Digg
-Josef Andersson, Digg
-Jesper Andersson, Försäkringskassan
-Josef Nordin, Försäkringskassan
-Mikael Nordin, Sunet
-Per Weijnitz, Statskontoret
-David Hall, Statskontoret
-Tolga Türkoglu, Arbetsförmedlingen
-Perham Panbehchi, Arbetsförmedlingen
-Magnus Brodén, Arbetsförmedlingen
-Andrea Berglund, Arbetsförmedlingen
-Anton Wiklund, Arbetsförmedlingen
-Jonas Södergren, Arbetsförmedlingen
-Johan Oelrich, Arbetsförmedlingen
-Maria Dalhage, Arbetsförmedlingen
+* Björn Molin, Digg
+* André Nilsson, Digg
+* Josef Andersson, Digg
+* Jesper Andersson, Försäkringskassan
+* Josef Nordin, Försäkringskassan
+* Mikael Nordin, Sunet
+* Per Weijnitz, Statskontoret
+* David Hall, Statskontoret
+* Tolga Türkoglu, Arbetsförmedlingen
+* Perham Panbehchi, Arbetsförmedlingen
+* Magnus Brodén, Arbetsförmedlingen
+* Andrea Berglund, Arbetsförmedlingen
+* Anton Wiklund, Arbetsförmedlingen
+* Jonas Södergren, Arbetsförmedlingen
+* Johan Oelrich, Arbetsförmedlingen
+* Maria Dalhage, Arbetsförmedlingen
 
 Syftet med mötet att är att samla konkreta erfarenheter och fånga vilket stöd som behövs för att komma vidare.
 
